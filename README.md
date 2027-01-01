@@ -7,8 +7,9 @@ Proyecto académico de la asignatura **Integración de Plataformas** orientado a
 ## Integrante
 | Nombre y Apellido | Usuario GitHub |
 | :--- | :--- |
-| [Tu Nombre y Apellido] | [@cristianmolinaj](https://github.com/cristianmolinaj) |
-
+| [Cristian Molina Jeria ] | [@cristianmolinaj](https://github.com/cristianmolinaj) |
+| [Claudio Camus Quintana] 
+| [Francisca Salas Vásquez]
 ## Estructura del repositorio (Monorepo)
 ```text
 ├── Actas/                  # Bitácoras semanales de avance y bloqueos
